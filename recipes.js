@@ -2191,5 +2191,31 @@ window.RECIPES = [
     "imageIds": [
       "1Xqmv_hiJAeoicfkKQzzcFr0-0hSU5mQR"
     ]
+  },
+  {
+    "sourceId": "eab12408cbba8accd3d8785d",
+    "sourceTimestamp": "2026/12/22 0:32:11",
+    "name": "SAYO",
+    "title": "豚ひき肉と厚揚げの味噌炒め",
+    "ferment": "醤油麹、甘酒、味噌",
+    "category": "main",
+    "labels": [
+      "主菜",
+      "肉",
+      "野菜",
+      "豆",
+      "醤油麹",
+      "甘酒",
+      "味噌"
+    ],
+    "materials": "豚ひき肉　　３００ｇ\n厚揚げ　　　　２枚\n人参　　　　　1/2本\nニラ　　　　　1/2束\n油　　　　　　適量\n塩コショウ　　適量\n酒　　　　　　大さじ２\n\nみりん　　　　大さじ２\n甘酒　　　　　大さじ２\n醤油麹　　　　大さじ２\n味噌　　　　　大さじ２\n豆板醤　　　　辛さが欲しい人はお好みで",
+    "steps": "厚揚げを１cmぐらいの厚さに切る。\n人参は細切り　ニラは３cmぐらいに切る。\n調味料を混ぜ合わせておく。\n油を引いたフライパンに　豚ひき肉を火が通るまで炒める。\n一旦　お皿に出す。\n厚揚げと人参をフライパンに入れてお酒を入れフタをして少し火を弱めて２～３分蒸し焼きにする。\n火が通ったら　肉を戻して　調味料を入れて混ぜ合わせていく。\nニラを入れて少ししんなりしたら出来上がり。",
+    "point": "厚揚げと人参を蒸し焼きにしてふっくら仕上げて肉の食感を際立てるようにしてみました。",
+    "familyComment": "味噌の旨味が全体的に絡まり美味しい。",
+    "consent": "フォームから自動掲載",
+    "imageId": "1-wbgDUihkTwzgRlwaKQaTOUvrTroq4vl",
+    "imageIds": [
+      "1-wbgDUihkTwzgRlwaKQaTOUvrTroq4vl"
+    ]
   }
 ];
