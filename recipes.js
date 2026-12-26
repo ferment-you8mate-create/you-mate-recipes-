@@ -2237,5 +2237,28 @@ window.RECIPES = [
     "consent": "フォームから自動掲載",
     "imageId": "",
     "imageIds": []
+  },
+  {
+    "sourceId": "236fbe6a906bb06a1d6d3b37",
+    "sourceTimestamp": "2026/12/26 22:44:52",
+    "name": "ちょこ",
+    "title": "甘酒プリン",
+    "ferment": "甘酒",
+    "category": "sweets",
+    "labels": [
+      "デザート",
+      "豆",
+      "甘酒"
+    ],
+    "materials": "甘酒100ml、無調整豆乳100ml、水50ml、粉寒天2g、バニラエッセンス　少々\nお好みで、黒蜜（黒糖＋水）or煮切りみりん",
+    "steps": "①鍋に粉寒天と水を入れ中火にかける\n    沸騰したら弱火にして木べらでかき混ぜな\n　がら2〜３分煮る\n②無調製豆乳を少しずつ加えて沸騰しないよ\n　うに温める\n③寒天が溶けたら火を止め、甘酒、バニラエ\n　ッセンスを入れて混ぜあわせたら容器に入\n　れて冷蔵庫で冷やす\n④黒蜜or煮切りみりんをかける\n※個人的には煮切りみりんが好きです",
+    "point": "甘酒は火を止めてから入れてください。",
+    "familyComment": "やさしい味でおいしいと言ってました。",
+    "consent": "フォームから自動掲載",
+    "imageId": "1AwGKEZtjdWYs1kFSCk-DY70lM77s8DQT",
+    "imageIds": [
+      "1AwGKEZtjdWYs1kFSCk-DY70lM77s8DQT",
+      "12ApW7KAlyw4bdapsjlg1tUVUwq7rNNJQ"
+    ]
   }
 ];
