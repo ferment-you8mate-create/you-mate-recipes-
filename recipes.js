@@ -2260,5 +2260,25 @@ window.RECIPES = [
       "1AwGKEZtjdWYs1kFSCk-DY70lM77s8DQT",
       "12ApW7KAlyw4bdapsjlg1tUVUwq7rNNJQ"
     ]
+  },
+  {
+    "sourceId": "2494c3c2c67ad469591e2eb7",
+    "sourceTimestamp": "2026/12/28 7:09:39",
+    "name": "ゆき",
+    "title": "しょうけんさんの甘酒とアーモンドのガトーショコラ",
+    "ferment": "甘酒",
+    "category": "sweets",
+    "labels": [
+      "デザート",
+      "ナッツ",
+      "甘酒"
+    ],
+    "materials": "レシピにラム酒を10gプラス",
+    "steps": "一番最後にラム酒を10gほどプラスしたらとってもおいしく、大人バージョンになりました♡",
+    "point": "ラム酒を好きなだけ入れるだけ。\n日本酒とかでも良いのかも",
+    "familyComment": "家族はもちろん、友達からプロ級！いただきました♪残った２つで争奪ジャンケン大会も。",
+    "consent": "フォームから自動掲載",
+    "imageId": "",
+    "imageIds": []
   }
 ];
